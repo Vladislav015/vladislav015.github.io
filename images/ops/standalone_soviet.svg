@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6eefb"/>
+      <stop offset="100%" stop-color="#f7f9fd"/>
+    </linearGradient>
+    <linearGradient id="brand2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d229c"/>
+      <stop offset="100%" stop-color="#1027b5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky2)"/>
+  <rect x="0" y="302" width="640" height="58" fill="#dfe6f2"/>
+  <!-- Standalone classic 3-story post office building -->
+  <rect x="76" y="72" width="488" height="230" rx="6" fill="#fcfaf6" stroke="#c2cde2" stroke-width="2"/>
+  <polygon points="62,74 320,28 578,74" fill="#d3dcef" stroke="#9eb1d6" stroke-width="2"/>
+  <!-- Central portico -->
+  <rect x="220" y="84" width="200" height="218" fill="#ffffff" stroke="#b9c7e4" stroke-width="1.8"/>
+  <rect x="234" y="96" width="172" height="32" rx="4" fill="url(#brand2)"/>
+  <text x="320" y="117" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">ПОЧТА РОССИИ</text>
+  <!-- Columns -->
+  <g fill="#e6ecf8" stroke="#b5c3e0" stroke-width="1.4">
+    <rect x="236" y="140" width="14" height="162"/>
+    <rect x="390" y="140" width="14" height="162"/>
+  </g>
+  <!-- Entrance door -->
+  <rect x="280" y="220" width="80" height="82" rx="3" fill="#1027b5"/>
+  <rect x="290" y="230" width="27" height="66" rx="2" fill="#e5eeff"/>
+  <rect x="323" y="230" width="27" height="66" rx="2" fill="#e5eeff"/>
+  <!-- Wing windows (3 floors) -->
+  <g fill="#dbe6fb" stroke="#98acd4" stroke-width="1.5">
+    <!-- 3rd floor -->
+    <rect x="104" y="94" width="42" height="44" rx="3"/>
+    <rect x="160" y="94" width="42" height="44" rx="3"/>
+    <rect x="438" y="94" width="42" height="44" rx="3"/>
+    <rect x="494" y="94" width="42" height="44" rx="3"/>
+    <!-- 2nd floor -->
+    <rect x="104" y="156" width="42" height="44" rx="3"/>
+    <rect x="160" y="156" width="42" height="44" rx="3"/>
+    <rect x="438" y="156" width="42" height="44" rx="3"/>
+    <rect x="494" y="156" width="42" height="44" rx="3"/>
+    <rect x="278" y="154" width="84" height="44" rx="3"/>
+    <!-- 1st floor -->
+    <rect x="104" y="220" width="42" height="52" rx="3"/>
+    <rect x="160" y="220" width="42" height="52" rx="3"/>
+    <rect x="438" y="220" width="42" height="52" rx="3"/>
+    <rect x="494" y="220" width="42" height="52" rx="3"/>
+  </g>
+  <!-- Steps -->
+  <rect x="256" y="300" width="128" height="10" rx="2" fill="#9fb0d1"/>
+</svg>
